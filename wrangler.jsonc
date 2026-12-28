@@ -3,6 +3,7 @@
   "main": "Source.js",
   "compatibility_date": "2025-01-01",
   "workers_dev": true,
+  "observability": { "enabled": true },
   "d1_databases": [
     {
       "binding": "DB",
