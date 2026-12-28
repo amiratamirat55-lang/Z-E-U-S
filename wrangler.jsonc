@@ -11,13 +11,5 @@
       "database_name": "zeus-panel-db",
       "database_id": "d85ea53e-82da-4f1c-8081-501a86f51ab2"
     }
-  ],
-  "durable_objects": {
-    "bindings": [
-      { "name": "SESSIONS", "class_name": "WebProxySession" }
-    ]
-  },
-  "migrations": [
-    { "tag": "v1", "new_sqlite_classes": ["WebProxySession"] }
   ]
 }
